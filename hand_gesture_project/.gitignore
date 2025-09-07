@@ -1,0 +1,31 @@
+# Visual Studio specific
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build Folders
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio Code settings
+.vscode/
+
+# Executables, object files, libraries
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# Others
+*.log
+*.ipch
+*.opensdf
+*.sdf
+*.cache
+*.dbmdl
+
